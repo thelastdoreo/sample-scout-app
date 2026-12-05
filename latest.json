@@ -1,23 +1,23 @@
 {
-  "version": "1.2.4",
-  "notes": "\n**Features**\n- **Beta releases in the app:** choose 'stable' or 'beta' under Releases in Help → About to get beta builds through the in-app updater, each with its own notes in What's New; switching back to stable waits for the next stable release.\n- On macOS, downloaded updates now install on the next restart, matching Windows.\n\n**Fixes**\n- Fixed an issue where theme colors sometimes displayed incorrectly on some systems.\n\n**Other**\n- Improved mouse handling in dropdown menus.\n- Revamped and unified logging for more comprehensive session logs.",
-  "pub_date": "2026-10-16T15:38:15Z",
+  "version": "1.2.5",
+  "notes": "\n**Fixes**\n- **Playback follows the default output device:** fixed an issue where rarely audio could go silent until a restart after the computer slept, or after the output device was switched or unplugged.\n- Fixed an issue where the editor sometimes went black on macOS 12.\n- Fixed an issue where actions in a sorted set (rename, add/remove, the context menu, shift-click, drag) sometimes applied to a different clip than the highlighted one.\n- Fixed an issue where sets lost their most-recently-used order after a relaunch.\n- Fixed an issue where a set's count left out its clips.\n- Fixed an issue where a renamed sample in a set lost its name on reload when the set held another file with the same name.\n- Renaming a clip in a set now renames it only in that set.",
+  "pub_date": "2026-12-05T00:22:17Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjRnVnIyZzd3R2JTdzgyczF4K1VtYW1CWXlJd2VmRy8wbzdwWmxYVTVoSzZaOE5oYkdHeEdCZ2JQR2t2dFNabVBRVFBHUmVRREVYYjBVWEViZ1YzZ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTYzOTk5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKaGZGYnRiMjN0eTFkWVFPeUlDaldxaHNtWEt5QXhJdGNRNStxcFdDZWFvY2psbWZEMFZLK2l2TUE0S3ZOSFJFcWt5dGNRbnBGMUNYV3M2QkRvb09UQ1E9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.4/Sample-Scout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcngzeFUrNXdxeU94NkdvZVBWNDZmaXBMTUFHWXk4Um8wWjA5cVdSemZHSGNoSDdQVnZrSUJIS3NmbmJKamtiQkc3VENvSnorNVlJL3NWcldXaDNyaGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIwNTI5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKaVVWTm1mYUU3K2t4eXg2cU8yWFU0dW5hd2E2K0hIWTZMa3pPeklacTVXZXV3cU9CV3FRL0VudlRoLzExSlJZeVh6dHBhTHFPd2dXcStrQmdKTUQ4QUE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.5/Sample-Scout.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjRnVnIyZzd3R2JTdzgyczF4K1VtYW1CWXlJd2VmRy8wbzdwWmxYVTVoSzZaOE5oYkdHeEdCZ2JQR2t2dFNabVBRVFBHUmVRREVYYjBVWEViZ1YzZ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTYzOTk5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKaGZGYnRiMjN0eTFkWVFPeUlDaldxaHNtWEt5QXhJdGNRNStxcFdDZWFvY2psbWZEMFZLK2l2TUE0S3ZOSFJFcWt5dGNRbnBGMUNYV3M2QkRvb09UQ1E9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.4/Sample-Scout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcngzeFUrNXdxeU94NkdvZVBWNDZmaXBMTUFHWXk4Um8wWjA5cVdSemZHSGNoSDdQVnZrSUJIS3NmbmJKamtiQkc3VENvSnorNVlJL3NWcldXaDNyaGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIwNTI5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKaVVWTm1mYUU3K2t4eXg2cU8yWFU0dW5hd2E2K0hIWTZMa3pPeklacTVXZXV3cU9CV3FRL0VudlRoLzExSlJZeVh6dHBhTHFPd2dXcStrQmdKTUQ4QUE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.5/Sample-Scout.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcnl5VjdCR0VWdGJJaG1HQkVEckZVTWhOMy9LN1B2VWkyL25nUVhVUG4rbWZ0UGZ2SDZsOVFBVXJNWm13a25Bd2VncWhOTldhbTNXTHF2dTdjQkdXWXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTY0ODQ2CWZpbGU6U2FtcGxlIFNjb3V0XzEuMi40X3g2NC1zZXR1cC5leGUKbVkwK083akpsMXo2ZGhTM0N3TUorcG5KM1hPTEFCRU1PbzVNRStjc3FhN01wUE1BRHp2azJHR2dJZGRxcUlTVzNJZmpnZkRkdlBDdUh5bk1TUTFoREE9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.4/Sample-Scout_1.2.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjRZZkJzUlM4N3NwckM1cFpHR3YvaytkVUZBb1lWZ0x5L3J3ckVhMWlmM0VPNmFkTEVTcGZrOWdTQXNJRUJtRThESk1CckQ5U0xvWnk3cE5KdzZiYlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIwMDA5CWZpbGU6U2FtcGxlIFNjb3V0XzEuMi41X3g2NC1zZXR1cC5leGUKRktnZlZULzVyZFpOaGV6ZENvNlAxS1o0Rk1jT0dnTTNrUEVhdnpWQjh5aE54ck0zV2FITEdtU0pKK3dhOHJwNkF2VU5HVVRRbXdFQ09RWEcxWVJVQUE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.5/Sample-Scout_1.2.5_x64-setup.exe"
     },
     "linux-x86_64": {
       "signature": "",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.4/Sample-Scout_1.2.4_amd64.deb"
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.5/Sample-Scout_1.2.5_amd64.deb"
     }
   }
 }

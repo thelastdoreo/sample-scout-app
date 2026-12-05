@@ -1,3 +1,15 @@
+## v1.2.5 (2026-12-05)
+
+
+**Fixes**
+- **Playback follows the default output device:** fixed an issue where rarely audio could go silent until a restart after the computer slept, or after the output device was switched or unplugged.
+- Fixed an issue where the editor sometimes went black on macOS 12.
+- Fixed an issue where actions in a sorted set (rename, add/remove, the context menu, shift-click, drag) sometimes applied to a different clip than the highlighted one.
+- Fixed an issue where sets lost their most-recently-used order after a relaunch.
+- Fixed an issue where a set's count left out its clips.
+- Fixed an issue where a renamed sample in a set lost its name on reload when the set held another file with the same name.
+- Renaming a clip in a set now renames it only in that set.
+
 ## v1.2.4 (2026-10-16)
 
 

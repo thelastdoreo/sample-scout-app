@@ -1,3 +1,11 @@
+## v1.2.6 (2026-12-07)
+
+
+**Fixes**
+- Fixed an issue where looped playback clicked at the loop point when the file's sample rate differed from the output device's (e.g. a 48 kHz file on a 44.1 kHz interface).
+- Fixed an issue where looped playback clicked at the first loop point after seeking on the timeline.
+- Fixed an issue where clips cut in the editor sometimes played from slightly before their start point, so loops set at zero crossings didn't loop cleanly.
+
 ## v1.2.5 (2026-12-05)
 
 

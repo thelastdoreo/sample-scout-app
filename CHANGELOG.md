@@ -1,3 +1,11 @@
+## v1.2.7 (2026-12-08)
+
+
+**Fixes**
+- Fixed an issue where clips shorter than about half a second sometimes played past their end point.
+- Fixed an issue where sample rate changes on export could sometimes affect clip length depending on conversion type.
+- Fixed an issue where some 32-bit float WAVs were detected as 16bit.
+
 ## v1.2.6 (2026-12-07)
 
 

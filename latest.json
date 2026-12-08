@@ -1,23 +1,23 @@
 {
-  "version": "1.2.6",
-  "notes": "\n**Fixes**\n- Fixed an issue where looped playback clicked at the loop point when the file's sample rate differed from the output device's (e.g. a 48 kHz file on a 44.1 kHz interface).\n- Fixed an issue where looped playback clicked at the first loop point after seeking on the timeline.\n- Fixed an issue where clips cut in the editor sometimes played from slightly before their start point, so loops set at zero crossings didn't loop cleanly.",
-  "pub_date": "2026-12-07T20:08:42Z",
+  "version": "1.2.7",
+  "notes": "\n**Fixes**\n- Fixed an issue where clips shorter than about half a second sometimes played past their end point.\n- Fixed an issue where sample rate changes on export could sometimes affect clip length depending on conversion type.\n- Fixed an issue where some 32-bit float WAVs were detected as 16bit.",
+  "pub_date": "2026-12-08T03:15:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjZZVEUvc3N4Vjk0ckZaRENtcGJNcElyWjViNk03M2VoeGMxOFNHaGF0SG9YQ1JYT0FjZjkyQkpnT2ZFT2E3UWJwZ1JnSzc2R2J1OFQ0L2pYT3pRTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjczODA3CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKVnIwR3pyazVxeGFLd3dhMmhVYjBpaUI2TmJMd0JkWFM2U1NBOUNHRko1ZHd5ZlEyWko3OHlXa3VtU2JIU0Z4ajcrWWZFSDVjcVBjRWNCbUtkUHZURGc9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjY5aWR3SWdMWG9pNHAwWlRFRnE0MTF5Z01iYk11UDVYZDlDL2poaVZSOXhDNVoxUXRnZVJjamZScmtvd3podm52cWZsZG16Uk1pQ3o4REQzUGRwd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5MzY5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKNUdMc2JBdjc3WUhhZU1pem9kZXBaYkkrcjFCSGtBSDBmd1hxZXJsNFZqOE9aS0pyV2ZOcEFGTUYwWSt6Tkxta2t6aEN2L2RTZTYyOEt5eTBEek1qREE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjZZVEUvc3N4Vjk0ckZaRENtcGJNcElyWjViNk03M2VoeGMxOFNHaGF0SG9YQ1JYT0FjZjkyQkpnT2ZFT2E3UWJwZ1JnSzc2R2J1OFQ0L2pYT3pRTGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjczODA3CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKVnIwR3pyazVxeGFLd3dhMmhVYjBpaUI2TmJMd0JkWFM2U1NBOUNHRko1ZHd5ZlEyWko3OHlXa3VtU2JIU0Z4ajcrWWZFSDVjcVBjRWNCbUtkUHZURGc9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjY5aWR3SWdMWG9pNHAwWlRFRnE0MTF5Z01iYk11UDVYZDlDL2poaVZSOXhDNVoxUXRnZVJjamZScmtvd3podm52cWZsZG16Uk1pQ3o4REQzUGRwd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5MzY5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKNUdMc2JBdjc3WUhhZU1pem9kZXBaYkkrcjFCSGtBSDBmd1hxZXJsNFZqOE9aS0pyV2ZOcEFGTUYwWSt6Tkxta2t6aEN2L2RTZTYyOEt5eTBEek1qREE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjlZR3FrR291dmR5NTdaMDg1V0J6ZktWRlI0d3FNY3pQZW9qbXdBZk5oOXZXZmVNRGtpcVZKQmZsbjBSb3FkaWRtbjI4WDJ0ZnQ4eGJxNXkxdE1aY1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc0MDMwCWZpbGU6U2FtcGxlIFNjb3V0XzEuMi42X3g2NC1zZXR1cC5leGUKc2VVZnRKd0IvU2d6YnladzBPSFVLY3JrWWpuQzUxRyt1U2QzSWgzUzVlMG1IVHE5OGV0ZG9MZ2V1U3Zmb21QSDVCZWY3c3RyTWVsS0RSS0M0NWlZQkE9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout_1.2.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjU3cm1jb1pHRzNKS1REZ1dpdW5uOE5la3dVcXNrZVBFN0JnRDI3VU16MDRXazVtTlpMSWRWemljL0JIU2RWTmlGcWkxNnNFMGp2MVhxZlgrRHhyQ0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5NTg5CWZpbGU6U2FtcGxlIFNjb3V0XzEuMi43X3g2NC1zZXR1cC5leGUKVmE4eVNlWFpZa1Q3VUdFblhlNHFLVnpLZlcvdklSRG91M2dmV0pHR0I5RHdoNXY5SjZEZkZkNmUrR2tyUFlqZU9pVjBQZTBHOHhYMU51UHhYdk53QWc9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_x64-setup.exe"
     },
     "linux-x86_64": {
       "signature": "",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout_1.2.6_amd64.deb"
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_amd64.deb"
     }
   }
 }

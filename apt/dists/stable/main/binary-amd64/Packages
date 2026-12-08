@@ -1,14 +1,14 @@
 Package: sample-scout
-Version: 1.2.6
+Version: 1.2.7
 Architecture: amd64
 Maintainer: you
-Installed-Size: 59780
+Installed-Size: 59773
 Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/s/sample-scout/Sample-Scout_1.2.6_amd64.deb
-Size: 21468790
-MD5sum: eb795ed5607668a10939519f197126b6
-SHA1: b9f27cd8e1123803d126cc928683420f358444d9
-SHA256: 75b5db893b326ef2cdb98302f8a14ad1ef0384cd813f40f96c559e921526d3b6
+Filename: pool/main/s/sample-scout/Sample-Scout_1.2.7_amd64.deb
+Size: 21470370
+MD5sum: 079751c2dc3fdcb968a5481ea0efe907
+SHA1: a2db3902faa0ca1f5f7cb39b50d89728fe9bda51
+SHA256: af79c327f5254295cd297d16bcdc4ce31588050db29c6d61dc876e5ff26d3873
 Priority: optional
 Description: A professional sample manager for music producers
  (none)

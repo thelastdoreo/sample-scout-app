@@ -1,7 +1,7 @@
 # Download redirects (latest release)
-/macos       https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout_1.2.6_universal.dmg      302
-/windows     https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout_1.2.6_x64-setup.exe      302
-/linux       https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout_1.2.6_amd64.deb          302
+/macos       https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_universal.dmg      302
+/windows     https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_x64-setup.exe      302
+/linux       https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_amd64.deb          302
 
 # Beta download redirects (newest build on the beta track)
 /macos/beta       https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.3.0-beta.2/Sample-Scout_1.3.0-beta.2_universal.dmg      302
@@ -30,3 +30,4 @@
 /apt/pool/main/s/sample-scout/Sample-Scout_1.2.4_amd64.deb  https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.4/Sample-Scout_1.2.4_amd64.deb  302
 /apt/pool/main/s/sample-scout/Sample-Scout_1.2.5_amd64.deb  https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.5/Sample-Scout_1.2.5_amd64.deb  302
 /apt/pool/main/s/sample-scout/Sample-Scout_1.2.6_amd64.deb  https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.6/Sample-Scout_1.2.6_amd64.deb  302
+/apt/pool/main/s/sample-scout/Sample-Scout_1.2.7_amd64.deb  https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_amd64.deb  302

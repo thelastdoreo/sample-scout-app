@@ -1,3 +1,10 @@
+## v1.2.8 (2026-12-19)
+
+
+**Fixes**
+- Fixed a rounding issue where sometimes fades began a frame late creating a click only during live playback in certain circumstances.
+- Fixed a race condition in the editor between the decoder and device stream which created inconsistency in the first few frames of playback.
+
 ## v1.2.7 (2026-12-08)
 
 

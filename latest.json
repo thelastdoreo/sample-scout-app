@@ -1,23 +1,23 @@
 {
-  "version": "1.2.7",
-  "notes": "\n**Fixes**\n- Fixed an issue where clips shorter than about half a second sometimes played past their end point.\n- Fixed an issue where sample rate changes on export could sometimes affect clip length depending on conversion type.\n- Fixed an issue where some 32-bit float WAVs were detected as 16bit.",
-  "pub_date": "2026-12-08T03:15:13Z",
+  "version": "1.2.8",
+  "notes": "\n**Fixes**\n- Fixed a rounding issue where sometimes fades began a frame late creating a click only during live playback in certain circumstances.\n- Fixed a race condition in the editor between the decoder and device stream which created inconsistency in the first few frames of playback.",
+  "pub_date": "2026-12-19T22:35:20Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjY5aWR3SWdMWG9pNHAwWlRFRnE0MTF5Z01iYk11UDVYZDlDL2poaVZSOXhDNVoxUXRnZVJjamZScmtvd3podm52cWZsZG16Uk1pQ3o4REQzUGRwd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5MzY5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKNUdMc2JBdjc3WUhhZU1pem9kZXBaYkkrcjFCSGtBSDBmd1hxZXJsNFZqOE9aS0pyV2ZOcEFGTUYwWSt6Tkxta2t6aEN2L2RTZTYyOEt5eTBEek1qREE9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjU1dXVibUFDbjNuSUx1bDdkVVh3MWl4bjhnK2RTMXdoYVh4L1REYk9FNlNPRjBiUzZpWTRwNGM2OURqejNVZDBBR0w2N2dnVUVwNFBRWHpQZlhQMGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE5NTQwCWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKY3U5RE9qY2liWVg1R3h0blliTllxWjN6STRvd08ySXVPaHdMWG5VWmp0NzkyZ0psTWR1NDFmMlFjVEdRRy9NTVNsLzdoMHg5czZZUEl4Nm1BOWlzREE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.8/Sample-Scout.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjY5aWR3SWdMWG9pNHAwWlRFRnE0MTF5Z01iYk11UDVYZDlDL2poaVZSOXhDNVoxUXRnZVJjamZScmtvd3podm52cWZsZG16Uk1pQ3o4REQzUGRwd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5MzY5CWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKNUdMc2JBdjc3WUhhZU1pem9kZXBaYkkrcjFCSGtBSDBmd1hxZXJsNFZqOE9aS0pyV2ZOcEFGTUYwWSt6Tkxta2t6aEN2L2RTZTYyOEt5eTBEek1qREE9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjU1dXVibUFDbjNuSUx1bDdkVVh3MWl4bjhnK2RTMXdoYVh4L1REYk9FNlNPRjBiUzZpWTRwNGM2OURqejNVZDBBR0w2N2dnVUVwNFBRWHpQZlhQMGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE5NTQwCWZpbGU6U2FtcGxlIFNjb3V0LmFwcC50YXIuZ3oKY3U5RE9qY2liWVg1R3h0blliTllxWjN6STRvd08ySXVPaHdMWG5VWmp0NzkyZ0psTWR1NDFmMlFjVEdRRy9NTVNsLzdoMHg5czZZUEl4Nm1BOWlzREE9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.8/Sample-Scout.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjU3cm1jb1pHRzNKS1REZ1dpdW5uOE5la3dVcXNrZVBFN0JnRDI3VU16MDRXazVtTlpMSWRWemljL0JIU2RWTmlGcWkxNnNFMGp2MVhxZlgrRHhyQ0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njk5NTg5CWZpbGU6U2FtcGxlIFNjb3V0XzEuMi43X3g2NC1zZXR1cC5leGUKVmE4eVNlWFpZa1Q3VUdFblhlNHFLVnpLZlcvdklSRG91M2dmV0pHR0I5RHdoNXY5SjZEZkZkNmUrR2tyUFlqZU9pVjBQZTBHOHhYMU51UHhYdk53QWc9PQo=",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUEtnb3o4a1VKcjdrUFF5NUxaTTBRMG0wUUwrVTJHUHplaWxsRDhLZTlPZXpQMU9qeEZkVlNjV21aQ1RNRG14TUo5OUcrWDZzMWJvbjcyQVhRVDBCNEd6RmM1cDNnZ0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE5NjY1CWZpbGU6U2FtcGxlIFNjb3V0XzEuMi44X3g2NC1zZXR1cC5leGUKaHhPYzkwdEdYQTRzc2FMeTFJM1dmaVBaZkhRL1lEek9DbEpyVkdOMExaV3ZKdjJyRXZzSzB3TUxRengyU09YYy9LZ2dZUVcreVZ0cDVGalI2ZWFRQnc9PQo=",
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.8/Sample-Scout_1.2.8_x64-setup.exe"
     },
     "linux-x86_64": {
       "signature": "",
-      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.7/Sample-Scout_1.2.7_amd64.deb"
+      "url": "https://github.com/thelastdoreo/sample-scout-app/releases/download/v1.2.8/Sample-Scout_1.2.8_amd64.deb"
     }
   }
 }
